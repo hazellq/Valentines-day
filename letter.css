@@ -1,0 +1,48 @@
+.letter-box {
+    background-color: white;       /* makes it look like paper */
+    width: 80%;                    /* width of the letter */
+    max-width: 600px;              /* limits it on big screens */
+    margin: 100px auto;            /* centers horizontally and gives top space */
+    padding: 40px 30px;            /* inner space */
+    border-radius: 15px;           /* rounded corners for a soft look */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);  /* subtle shadow for depth */
+    text-align: center;
+    position: relative;            /* needed for absolute-positioned side images */
+  }
+  
+  /* List styling */
+  .letter-box ul {
+    list-style: none;              /* remove default bullets */
+    padding-left: 0;
+    margin: 20px auto 0 auto;      /* center horizontally */
+    display: inline-block;         /* shrink width to content */
+  }
+  
+  .letter-box ul li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+  }
+  
+  .letter-box ul li::before {
+    content: "❤️";                 /* heart bullet */
+    flex-shrink: 0;
+  }
+  
+  /* Side images */
+  .side-img {
+    position: absolute;            /* position relative to letter-box */
+    top: 50%;                      /* vertical center */
+    transform: translateY(-50%);   /* perfect vertical alignment */
+    width: 400px;                   /* adjust size */
+  }
+  
+  /* Left and Right positioning */
+  .side-img.left {
+    left: -60px;                   /* space from left side of letter box */
+  }
+  
+  .side-img.right {
+    right: -450px;                  /* space from right side of letter box */
+  }
